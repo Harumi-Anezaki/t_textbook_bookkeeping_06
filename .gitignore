@@ -1,0 +1,28 @@
+# 秘密情報・環境変数
+.env
+.env.*
+!.env.example
+
+# 書き込みと学習の記録が入る（自分用の地図とその控え）
+/study.html
+/backups/
+/_work/書き込みの控え.txt
+# 作り直せる生成物
+/.build_cache.json
+# 資料のコピーと資料メモ（資料一覧だけ公開する）
+/_sources/*
+!/_sources/資料一覧.md
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+__pycache__/
+*.py[cod]
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
